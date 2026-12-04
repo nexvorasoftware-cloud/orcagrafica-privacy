@@ -1,388 +1,147 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
-
-  <title>Política de Privacidade | OrçaGráfica</title>
-
-  <meta
-    name="description"
-    content="Política de Privacidade do aplicativo OrçaGráfica."
-  >
-
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family:
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Roboto,
-        Arial,
-        sans-serif;
-      background: #f5f7fa;
-      color: #202124;
-      line-height: 1.65;
-    }
-
-    .container {
-      width: min(900px, calc(100% - 32px));
-      margin: 40px auto;
-    }
-
-    .card {
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 40px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-    }
-
-    h1 {
-      margin-top: 0;
-      margin-bottom: 8px;
-      font-size: 32px;
-      line-height: 1.2;
-      color: #111827;
-    }
-
-    h2 {
-      margin-top: 34px;
-      margin-bottom: 12px;
-      font-size: 21px;
-      color: #111827;
-    }
-
-    p {
-      margin: 12px 0;
-    }
-
-    ul {
-      padding-left: 24px;
-    }
-
-    li {
-      margin: 6px 0;
-    }
-
-    .date {
-      color: #6b7280;
-      margin-bottom: 28px;
-    }
-
-    .brand {
-      font-weight: 700;
-      color: #2563eb;
-    }
-
-    .footer {
-      margin-top: 40px;
-      padding-top: 24px;
-      border-top: 1px solid #e5e7eb;
-      color: #6b7280;
-      font-size: 14px;
-    }
-
-    @media (max-width: 600px) {
-      .container {
-        width: min(100% - 20px, 900px);
-        margin: 20px auto;
-      }
-
-      .card {
-        padding: 24px 20px;
-        border-radius: 12px;
-      }
-
-      h1 {
-        font-size: 27px;
-      }
-
-      h2 {
-        font-size: 19px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<title>Política de Privacidade | OrçaGráfica</title>
+<meta name="description" content="Política de Privacidade do aplicativo OrçaGráfica: dados tratados, serviços utilizados, segurança, retenção e exclusão de conta.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#f3f5f8;color:#263244;line-height:1.7}
+.container{width:min(960px,calc(100% - 32px));margin:36px auto}
+.card{background:#fff;border:1px solid #e6eaf0;border-radius:18px;padding:42px;box-shadow:0 8px 30px rgba(25,39,58,.06)}
+h1{margin:0 0 10px;color:#111827;font-size:clamp(27px,4vw,36px);line-height:1.2}
+h2{margin:38px 0 12px;padding-bottom:8px;border-bottom:1px solid #edf0f4;color:#172033;font-size:21px}
+h3{margin:22px 0 8px;color:#243247;font-size:17px}p{margin:12px 0}ul,ol{padding-left:25px}li{margin:7px 0}
+a{color:#175cd3;overflow-wrap:anywhere}.date{color:#667085;margin:0 0 28px;font-size:14px}.intro{font-size:17px}
+.notice{margin:22px 0;padding:16px 18px;border-left:4px solid #4776d0;background:#f4f7fc;border-radius:8px}
+.toc{background:#f8fafc;border:1px solid #e8edf3;border-radius:12px;padding:18px 22px;margin:28px 0}
+.toc strong{display:block;margin-bottom:8px}.toc ol{margin:0;columns:2;column-gap:34px}.toc li{break-inside:avoid;margin:5px 0}
+.contact{background:#f8fafc;border:1px solid #e8edf3;border-radius:12px;padding:18px 20px;margin-top:16px}
+.footer{margin-top:42px;padding-top:22px;border-top:1px solid #e5eaf0;color:#667085;font-size:13px}
+code{background:#f1f3f6;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
+@media(max-width:650px){.container{width:min(100% - 18px,960px);margin:12px auto}.card{padding:25px 20px;border-radius:13px}h2{margin-top:30px;font-size:19px}.toc ol{columns:1}}
+</style>
 </head>
-
 <body>
+<main class="container"><article class="card">
+<h1>Política de Privacidade — OrçaGráfica</h1>
+<p class="date">Última atualização: 4 de dezembro de 2026</p>
+<p class="intro">Esta Política de Privacidade explica como o aplicativo <strong>OrçaGráfica</strong> trata dados pessoais e informações inseridas durante o uso de seus recursos. O documento se aplica à versão do aplicativo para Android, identificada pelo pacote <code>br.com.orcagrafica</code>.</p>
+<p>O OrçaGráfica é uma ferramenta de apoio a profissionais e empresas de comunicação visual para cadastrar clientes, materiais e veículos, calcular custos, criar e gerenciar orçamentos e gerar documentos em PDF.</p>
+<div class="notice"><strong>Em resumo:</strong> o aplicativo utiliza autenticação Google e serviços Firebase para conta, sincronização e funcionamento. Os dados inseridos em cadastros e orçamentos podem ser armazenados no dispositivo e, conforme o recurso utilizado, sincronizados com a nuvem. O aplicativo não vende dados pessoais e não utiliza SDKs de publicidade na versão Android aqui descrita.</div>
+<nav class="toc" aria-label="Sumário"><strong>Nesta política</strong><ol>
+<li><a href="#controlador">Responsável pelo tratamento</a></li><li><a href="#dados">Dados tratados</a></li><li><a href="#origem">Como os dados são obtidos</a></li><li><a href="#finalidades">Finalidades de uso</a></li><li><a href="#local">Armazenamento no dispositivo</a></li><li><a href="#nuvem">Armazenamento em nuvem</a></li><li><a href="#terceiros">Serviços e terceiros</a></li><li><a href="#analytics">Análise, falhas e identificadores</a></li><li><a href="#compras">Planos e assinaturas</a></li><li><a href="#pdf">Orçamentos, imagens e PDFs</a></li><li><a href="#compartilhamento">Compartilhamento e publicidade</a></li><li><a href="#retencao">Retenção e eliminação</a></li><li><a href="#seguranca">Segurança</a></li><li><a href="#exclusao">Exclusão da conta</a></li><li><a href="#direitos">Direitos dos titulares</a></li><li><a href="#criancas">Crianças e adolescentes</a></li><li><a href="#internacional">Tratamento internacional</a></li><li><a href="#alteracoes">Alterações</a></li><li><a href="#contato">Contato</a></li>
+</ol></nav>
+
+<h2 id="controlador">1. Responsável pelo tratamento dos dados</h2>
+<p>Para os tratamentos realizados para disponibilizar e operar o OrçaGráfica, o responsável pelas decisões sobre as finalidades e os meios essenciais do tratamento é:</p>
+<div class="contact"><strong>Responsável:</strong> Kayque Ferreira dos Santos<br><strong>Nome de divulgação:</strong> NEXVORA — Digital Products &amp; Software<br><strong>Aplicativo:</strong> OrçaGráfica<br><strong>Privacidade e exclusão de conta:</strong> <a href="mailto:nexvora.software@gmail.com">nexvora.software@gmail.com</a><br><strong>Suporte técnico:</strong> <a href="mailto:nexvorasoftware+suporte@gmail.com">nexvorasoftware+suporte@gmail.com</a></div>
+<p>Nesta política, “nós” se refere ao responsável pelo OrçaGráfica. Os fornecedores tecnológicos mencionados adiante podem tratar informações para prestar os serviços de infraestrutura, autenticação, análise, diagnóstico e cobrança correspondentes.</p>
+
+<h2 id="dados">2. Dados tratados pelo aplicativo</h2>
+<p>Os dados efetivamente tratados dependem dos recursos utilizados e das informações que o usuário decide inserir. Eles podem incluir:</p>
+<h3>2.1. Dados da conta e autenticação</h3>
+<ul><li>Identificador da conta no Firebase (UID);</li><li>Nome e endereço de e-mail associados à autenticação Google;</li><li>Informações técnicas necessárias para autenticar a conta e manter a sessão.</li></ul>
+<p>Na versão Android descrita nesta política, o acesso à conta utiliza autenticação Google. O aplicativo não oferece o antigo fluxo de utilização como convidado.</p>
+<h3>2.2. Dados da empresa ou gráfica</h3>
+<ul><li>Nome da empresa ou gráfica;</li><li>Telefone e WhatsApp;</li><li>Endereço e e-mail comercial;</li><li>CPF ou CNPJ, quando informado;</li><li>Informações de configuração comercial e logotipo.</li></ul>
+<h3>2.3. Dados de clientes cadastrados pelo usuário</h3>
+<ul><li>Nome do cliente ou contato;</li><li>Telefone;</li><li>Nome da empresa do cliente, quando informado;</li><li>Observações inseridas pelo usuário.</li></ul>
+<p>O usuário é responsável por inserir apenas informações necessárias e por possuir fundamento legítimo para cadastrar dados de seus próprios clientes e contatos. Quando cadastrar dados de terceiros, deverá fornecer a eles as informações de privacidade exigidas pela legislação aplicável.</p>
+<h3>2.4. Materiais, veículos e orçamentos</h3>
+<ul><li>Descrições e características de materiais e produtos;</li><li>Dados de veículos utilizados em cálculos e deslocamentos;</li><li>Descrição dos serviços, medidas, quantidades e valores;</li><li>Custos, condições comerciais, instalação e deslocamento;</li><li>Observações, informações do cliente e demais campos preenchidos no orçamento;</li><li>Imagens de materiais e imagens de assinatura inseridas em orçamentos, quando o recurso for utilizado.</li></ul>
+<h3>2.5. Fotos, logotipo e assinatura</h3>
+<p>O usuário pode selecionar fotografias de materiais e inserir imagem de assinatura em determinados recursos do aplicativo. Conforme o recurso e o fluxo utilizado, essas imagens podem permanecer como arquivos no dispositivo e também ser incorporadas ao conteúdo do orçamento em formato codificado (Base64), que pode ser sincronizado e armazenado no Firestore.</p>
+<p>O logotipo da empresa é mantido localmente no dispositivo na implementação examinada. O caminho ou referência local pode integrar os dados de configuração sincronizados, mas o arquivo do logotipo não é enviado ao Firebase Storage. O Firebase Storage não é utilizado pela versão Android descrita nesta política.</p>
+<h3>2.6. Dados de compras e assinatura</h3>
+<ul><li>Identificação do produto/plano adquirido;</li><li>Informações sobre o estado da assinatura e sua validação;</li><li>Dados técnicos necessários à validação da compra, incluindo token de compra processado para essa finalidade.</li></ul>
+<p>O aplicativo não recebe nem armazena os dados completos do cartão bancário utilizado na compra realizada pela Google Play.</p>
+<h3>2.7. Dados técnicos e identificadores</h3>
+<ul><li>Identificadores técnicos associados à instalação, ao dispositivo ou aos serviços utilizados;</li><li>Eventos de utilização e interação necessários à análise de uso;</li><li>Registros de falhas e informações de diagnóstico técnico;</li><li>Informações técnicas utilizadas pelos mecanismos de segurança e integridade do aplicativo.</li></ul>
+
+<h2 id="origem">3. Como os dados são obtidos</h2>
+<p>Os dados podem ser obtidos diretamente do usuário, quando cria ou atualiza cadastros, configurações e orçamentos; da conta Google, por meio da autenticação; do dispositivo, quando seleciona fotos ou arquivos; automaticamente, por meio dos serviços de análise, diagnóstico, autenticação, segurança e infraestrutura; e da Google Play, por meio do fluxo de compra e validação de assinaturas.</p>
+
+<h2 id="finalidades">4. Para que os dados são utilizados</h2>
+<ul><li>Criar, autenticar e proteger a conta;</li><li>Identificar a conta e associar a ela os dados correspondentes;</li><li>Permitir o cadastro e gerenciamento de empresas, clientes, materiais e veículos;</li><li>Calcular custos, medidas, quantidades, deslocamentos e valores;</li><li>Criar, consultar, editar e gerenciar orçamentos;</li><li>Gerar documentos PDF e permitir que o usuário os salve ou compartilhe;</li><li>Sincronizar e restaurar dados associados à conta;</li><li>Controlar recursos e limites dos planos disponíveis;</li><li>Validar compras e o estado das assinaturas;</li><li>Identificar falhas, avaliar o funcionamento e melhorar a estabilidade;</li><li>Proteger o serviço contra acessos indevidos, fraude e uso não autorizado;</li><li>Atender solicitações de suporte, privacidade e exclusão;</li><li>Cumprir obrigações legais e exercer direitos, quando aplicável.</li></ul>
+
+<h2 id="local">5. Armazenamento no dispositivo e funcionamento offline</h2>
+<p>O OrçaGráfica utiliza armazenamento local para manter informações necessárias ao funcionamento do aplicativo, incluindo dados em cache, preferências, configurações, arquivos e itens aguardando sincronização. Isso permite que determinados recursos continuem disponíveis sem conexão com a internet, de acordo com o plano, as permissões e as regras do aplicativo.</p>
+<p>Os dados locais podem incluir cadastros, informações de orçamentos e arquivos selecionados pelo usuário. Quando a conexão é restabelecida, os itens elegíveis podem ser enviados aos serviços em nuvem para sincronização.</p>
+<p>A disponibilidade offline não significa que todos os recursos funcionem sem internet. Autenticação, validação de assinatura, permissões e operações que dependem dos serviços em nuvem podem exigir conexão.</p>
+
+<h2 id="nuvem">6. Armazenamento em nuvem e organização dos dados</h2>
+<p>O OrçaGráfica utiliza Firebase, incluindo Firebase Authentication, Cloud Firestore e Cloud Functions. Os dados de conta e os registros necessários ao funcionamento podem ser armazenados em coleções e documentos vinculados ao identificador (UID) da conta autenticada.</p>
+<p>O Firestore pode armazenar dados de perfil, configurações da empresa, clientes, materiais, veículos, orçamentos, informações de uso dos planos e registros necessários à validação e ao controle de assinaturas.</p>
+<p>As Cloud Functions executam operações no servidor, como validações, registros de utilização de recursos e procedimentos relacionados à conta. O acesso aos dados é organizado por conta, com o objetivo de evitar que informações de um usuário sejam disponibilizadas a outro.</p>
+
+<h2 id="terceiros">7. Serviços de terceiros e fornecedores de tecnologia</h2>
+<p>Para disponibilizar o aplicativo, determinados dados são processados por fornecedores de tecnologia. Os principais serviços identificados na versão Android examinada são:</p>
+<ul><li><strong>Google e Firebase Authentication:</strong> autenticação e identificação da conta;</li><li><strong>Firebase Cloud Firestore:</strong> armazenamento e sincronização dos dados;</li><li><strong>Firebase Cloud Functions:</strong> execução de validações e operações de backend;</li><li><strong>Google Analytics for Firebase:</strong> métricas e análise de utilização;</li><li><strong>Firebase Crashlytics:</strong> identificação e análise de falhas;</li><li><strong>Firebase App Check com Play Integrity:</strong> verificação da autenticidade e integridade das solicitações provenientes do aplicativo Android;</li><li><strong>Google Play Billing:</strong> processamento das compras e gerenciamento das assinaturas feitas pela Google Play.</li></ul>
+<p>Esses fornecedores tratam informações conforme os serviços prestados, seus próprios termos e suas políticas de privacidade. O uso desses fornecedores não significa que o OrçaGráfica autorize a utilização dos dados dos orçamentos para publicidade própria desses fornecedores.</p>
+
+<h2 id="analytics">8. Análise de uso, falhas, identificadores e localização aproximada</h2>
+<p>O aplicativo utiliza Google Analytics for Firebase para obter métricas técnicas e estatísticas de utilização, e Firebase Crashlytics para receber registros relacionados a falhas. Essas ferramentas podem processar identificadores técnicos e informações sobre o uso e o funcionamento do aplicativo.</p>
+<p>O aplicativo não solicita permissão de GPS nem utiliza uma função própria de localização precisa para acompanhar o usuário. Entretanto, serviços de análise podem inferir uma localização aproximada, como região ou país, a partir de informações de rede, incluindo o endereço IP, conforme os recursos e configurações do fornecedor.</p>
+<p>O OrçaGráfica não utiliza, na versão Android examinada, SDK de publicidade direcionada nem solicita a permissão Android <code>AD_ID</code> para publicidade.</p>
+<p>Os dados de análise e diagnóstico são utilizados para compreender o funcionamento do serviço, identificar erros e melhorar sua estabilidade. Não são utilizados para vender perfis de usuários ou direcionar anúncios dentro do aplicativo.</p>
+
+<h2 id="compras">9. Planos, compras e assinaturas</h2>
+<p>O OrçaGráfica disponibiliza recursos gratuitos e recursos vinculados ao plano Pro. A contratação de planos pagos é realizada pela Google Play, conforme os preços, períodos, condições e informações exibidos no momento da compra.</p>
+<p>A Google Play processa a transação e administra os meios de pagamento. O OrçaGráfica recebe e utiliza as informações técnicas necessárias para validar a compra, identificar o produto contratado e reconhecer o estado da assinatura. A validação pode envolver o envio do token de compra e do identificador do produto a uma função de backend. Um hash criptográfico do token é utilizado nos registros internos de validação.</p>
+<p>O OrçaGráfica não coleta os dados completos do cartão utilizado na Google Play. O cancelamento da renovação e o gerenciamento da assinatura devem ser realizados na área de assinaturas da própria Google Play.</p>
+<div class="notice"><strong>Atenção:</strong> excluir a conta do OrçaGráfica não cancela automaticamente uma assinatura contratada pela Google Play. Para evitar futuras cobranças, o usuário deve cancelar a assinatura separadamente na Google Play. A exclusão da conta pode ser solicitada mesmo que exista um plano Pro ativo.</div>
+
+<h2 id="pdf">10. Orçamentos, imagens e documentos PDF</h2>
+<p>Os dados inseridos pelo usuário podem ser utilizados para compor orçamentos, cálculos e documentos PDF. A geração do PDF ocorre no dispositivo. O aplicativo não envia automaticamente o arquivo PDF gerado para um serviço de armazenamento em nuvem na implementação examinada.</p>
+<p>O usuário decide se deseja salvar, imprimir ou compartilhar o PDF por meio das funções do dispositivo ou de outros aplicativos. Ao compartilhar um documento, o usuário passa a controlar o envio e deve verificar se o destinatário está autorizado a receber as informações nele contidas.</p>
+<p>Fotos de materiais e imagens de assinatura podem ser incorporadas ao conteúdo de determinados orçamentos. Quando esses orçamentos são sincronizados, o conteúdo da imagem incorporado ao registro pode ser armazenado no Firestore. Isso é diferente do armazenamento do arquivo original no dispositivo.</p>
+
+<h2 id="compartilhamento">11. Compartilhamento, venda e publicidade</h2>
+<p>O responsável pelo OrçaGráfica não vende dados pessoais dos usuários e não comercializa listas de clientes, orçamentos ou informações inseridas no aplicativo. A versão Android examinada não contém SDK de publicidade.</p>
+<p>Para operar os recursos descritos nesta política, informações podem ser processadas pelos fornecedores de infraestrutura indicados na seção 7, na condição e nos limites necessários à prestação dos respectivos serviços. Esses tratamentos técnicos devem ser diferenciados da venda de dados ou do compartilhamento para publicidade independente.</p>
+<p>O usuário também pode iniciar, por conta própria, o compartilhamento de um PDF ou de outras informações por meio das funções do dispositivo. Esse envio ocorre sob sua iniciativa e responsabilidade.</p>
+
+<h2 id="retencao">12. Retenção e eliminação de dados</h2>
+<p>Os dados de cadastro, clientes, materiais, veículos, configurações e orçamentos são mantidos enquanto forem necessários para disponibilizar os recursos da conta ou até que o usuário solicite a exclusão, ressalvadas hipóteses legítimas de conservação previstas em lei.</p>
+<p>Os dados técnicos possuem ciclos de retenção próprios dos serviços utilizados. Na configuração examinada, o Google Analytics estava configurado com retenção de 2 meses para eventos e 14 meses para dados de usuários, com redefinição do período por nova atividade. Registros de Cloud Logging podem seguir as políticas configuradas no projeto, incluindo 30 dias para o bucket padrão e 400 dias para o bucket de registros obrigatórios. O Crashlytics possui retenção própria para relatórios de falhas e dados técnicos associados, conforme a configuração e documentação do serviço.</p>
+<p>Esses prazos técnicos não representam um prazo geral de conservação dos dados de orçamento ou de cadastro. A disponibilidade de registros em sistemas de diagnóstico e infraestrutura pode não terminar no mesmo instante da exclusão da conta, de acordo com os ciclos técnicos e obrigações aplicáveis dos fornecedores.</p>
+<p>Arquivos mantidos exclusivamente no dispositivo, como o logotipo e arquivos de fotos ou assinaturas, podem permanecer no aparelho após a exclusão da conta. A exclusão da conta na nuvem não deve ser entendida como remoção automática desses arquivos locais. O usuário deve removê-los do dispositivo, se também desejar eliminá-los.</p>
+
+<h2 id="seguranca">13. Segurança da informação</h2>
+<p>São adotadas medidas técnicas e organizacionais compatíveis com a natureza do serviço, incluindo autenticação de usuários, separação lógica dos dados por conta, regras de acesso aos serviços Firebase, processamento de operações sensíveis no backend e mecanismos de verificação de integridade do aplicativo Android.</p>
+<p>O uso de serviços de infraestrutura e de mecanismos de segurança reduz riscos, mas nenhum sistema conectado à internet pode garantir proteção absoluta. O usuário também deve proteger o acesso à sua conta Google, manter o dispositivo seguro e evitar compartilhar documentos com pessoas não autorizadas.</p>
+
+<h2 id="exclusao">14. Exclusão da conta e dos dados</h2>
+<p>O usuário pode solicitar a exclusão da conta do OrçaGráfica diretamente pelo recurso de exclusão disponível no aplicativo, na área de conta, ou solicitar orientação pelo e-mail <a href="mailto:nexvora.software@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20exclus%C3%A3o%20de%20conta%20Or%C3%A7aGr%C3%A1fica">nexvora.software@gmail.com</a>.</p>
+<p>Para permitir o atendimento de uma solicitação enviada por e-mail, informe que se trata de exclusão de conta do OrçaGráfica e utilize, preferencialmente, o endereço de e-mail associado à conta. Poderão ser solicitadas informações estritamente necessárias para confirmar que o pedido foi feito pelo titular ou por pessoa legitimada.</p>
+<p>O procedimento de exclusão utiliza uma função de backend denominada <code>excluirConta</code>. Quando executado com sucesso, o procedimento remove os dados associados ao UID da conta nas estruturas de dados abrangidas pela rotina, incluindo documentos e subcoleções correspondentes no Firestore, registros vinculados à conta e a conta no Firebase Authentication.</p>
+<p>O procedimento foi testado, inclusive após a correção que permite solicitar a exclusão mesmo quando a conta possui um plano Pro ativo. A exclusão da conta não substitui o cancelamento da renovação da assinatura na Google Play; o usuário deve gerenciar essa assinatura separadamente, conforme explicado na seção 9.</p>
+<p>A exclusão dos dados associados à conta na nuvem não apaga automaticamente arquivos que estejam armazenados localmente no aparelho, como logotipo, fotografias de materiais ou imagens de assinatura. O usuário deverá removê-los do dispositivo caso também queira eliminá-los.</p>
+<p>Informações que precisem ser conservadas por obrigação legal, exercício regular de direitos, segurança ou prevenção de fraude poderão ser mantidas somente pelo período e na extensão necessários à finalidade legítima correspondente. Quando aplicável, dados mantidos para essas finalidades terão acesso restrito.</p>
+
+<h2 id="direitos">15. Direitos dos titulares de dados</h2>
+<p>Nos termos da legislação aplicável, especialmente da Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD), o titular pode solicitar, conforme os requisitos legais:</p>
+<ul><li>Confirmação da existência de tratamento de dados pessoais;</li><li>Acesso aos dados pessoais tratados;</li><li>Correção de dados incompletos, inexatos ou desatualizados;</li><li>Anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a lei;</li><li>Informações sobre entidades públicas e privadas com as quais os dados possam ser compartilhados;</li><li>Informações sobre a possibilidade de não fornecer consentimento e suas consequências, quando o tratamento depender de consentimento;</li><li>Revogação do consentimento, quando essa for a base legal aplicável;</li><li>Eliminação dos dados tratados com consentimento, observadas as exceções legais.</li></ul>
+<p>Para exercer esses direitos, entre em contato pelo endereço <a href="mailto:nexvora.software@gmail.com">nexvora.software@gmail.com</a>. O pedido será analisado e poderá exigir confirmação de identidade para proteger os dados do titular e impedir solicitações indevidas.</p>
 
-  <main class="container">
-    <article class="card">
-
-      <h1>Política de Privacidade — OrçaGráfica</h1>
-
-      <p class="date">
-        Última atualização: 07 de setembro de 2026
-      </p>
-
-      <p>
-        A <span class="brand">OrçaGráfica</span> é uma aplicação destinada
-        à criação e gerenciamento de orçamentos para serviços gráficos,
-        permitindo o cadastro de clientes, materiais, veículos,
-        configurações da empresa e geração de documentos em PDF.
-      </p>
-
-      <p>
-        Esta Política de Privacidade explica como as informações utilizadas
-        pelo aplicativo são armazenadas, utilizadas e protegidas.
-      </p>
-
-
-      <h2>1. Informações utilizadas pelo aplicativo</h2>
-
-      <p>
-        Dependendo dos recursos utilizados, o aplicativo pode armazenar
-        informações fornecidas pelo usuário, incluindo:
-      </p>
-
-      <ul>
-        <li>Nome e informações da empresa;</li>
-        <li>Telefone e WhatsApp;</li>
-        <li>Endereço e informações comerciais;</li>
-        <li>Dados de clientes cadastrados;</li>
-        <li>Dados de materiais e produtos;</li>
-        <li>Dados de veículos utilizados nos cálculos;</li>
-        <li>Informações dos orçamentos;</li>
-        <li>Medidas, quantidades e valores utilizados nos cálculos;</li>
-        <li>Observações e condições comerciais;</li>
-        <li>
-          Imagem ou logotipo da empresa, quando fornecido pelo usuário.
-        </li>
-      </ul>
-
-
-      <h2>2. Conta e autenticação</h2>
-
-      <p>
-        O OrçaGráfica pode permitir o uso do aplicativo como convidado
-        ou mediante autenticação com uma conta Google.
-      </p>
-
-      <p>
-        Quando o usuário utiliza a autenticação Google, informações
-        necessárias para identificação e associação da conta podem ser
-        utilizadas para vincular os dados do aplicativo à respectiva
-        conta.
-      </p>
-
-      <p>
-        A autenticação e os recursos relacionados à conta podem utilizar
-        serviços fornecidos pelo Google e pelo Firebase.
-      </p>
-
-
-      <h2>3. Uso dos dados</h2>
-
-      <p>
-        As informações são utilizadas para fornecer as funcionalidades
-        do OrçaGráfica, incluindo:
-      </p>
-
-      <ul>
-        <li>Criação e gerenciamento de orçamentos;</li>
-        <li>Cálculo de custos;</li>
-        <li>Cadastro e gerenciamento de clientes;</li>
-        <li>Cadastro e gerenciamento de materiais;</li>
-        <li>Cadastro e gerenciamento de veículos;</li>
-        <li>
-          Configuração das informações comerciais da empresa;
-        </li>
-        <li>Geração de documentos em PDF;</li>
-        <li>
-          Sincronização e restauração dos dados associados à conta,
-          quando esses recursos estiverem disponíveis e forem utilizados.
-        </li>
-      </ul>
-
-
-      <h2>4. Armazenamento local</h2>
-
-      <p>
-        Algumas informações podem ser armazenadas localmente no dispositivo
-        para permitir o funcionamento do aplicativo, inclusive quando não
-        houver conexão com a internet.
-      </p>
-
-      <p>
-        No modo convidado, os dados permanecem associados ao armazenamento
-        local do dispositivo até que o usuário realize alguma ação de
-        migração ou associação disponibilizada pelo aplicativo.
-      </p>
-
+<h2 id="criancas">16. Crianças e adolescentes</h2>
+<p>O OrçaGráfica é uma ferramenta voltada à gestão de atividades comerciais e serviços gráficos, não sendo direcionado especificamente a crianças. O responsável pelo aplicativo não solicita intencionalmente dados de crianças para criar perfis ou oferecer serviços direcionados a elas. Caso seja identificado tratamento inadequado de dados de crianças ou adolescentes, o responsável poderá adotar medidas para avaliar e corrigir a situação, observada a legislação aplicável.</p>
 
-      <h2>5. Armazenamento em nuvem</h2>
+<h2 id="internacional">17. Tratamento e armazenamento internacional</h2>
+<p>Os fornecedores de infraestrutura utilizados pelo aplicativo podem processar ou armazenar informações em servidores localizados no Brasil ou em outros países, conforme a arquitetura, a disponibilidade e as condições dos serviços contratados. Quando houver transferência internacional de dados pessoais, ela deverá observar os requisitos da LGPD e as regras aplicáveis ao fornecedor e à operação.</p>
 
-      <p>
-        Quando o usuário utiliza recursos de conta e sincronização,
-        os dados necessários ao funcionamento desses recursos podem ser
-        armazenados em serviços de infraestrutura em nuvem utilizados
-        pelo aplicativo.
-      </p>
+<h2 id="alteracoes">18. Alterações desta Política de Privacidade</h2>
+<p>Esta política poderá ser atualizada para refletir mudanças no aplicativo, nos serviços tecnológicos utilizados, nas práticas de tratamento ou na legislação. A data de atualização será indicada no início do documento. Recomendamos que o usuário consulte esta página periodicamente.</p>
+<p>Alterações relevantes poderão ser comunicadas por meios disponíveis no aplicativo ou por outros canais adequados, quando necessário.</p>
 
-      <p>
-        O OrçaGráfica utiliza serviços do Firebase, incluindo recursos
-        relacionados à autenticação e ao armazenamento de dados.
-      </p>
+<h2 id="contato">19. Contato e solicitações de privacidade</h2>
+<p>Para dúvidas sobre esta política, solicitações relacionadas a dados pessoais, exercício de direitos previstos na LGPD ou pedidos de exclusão de conta, utilize o contato abaixo:</p>
+<div class="contact"><strong>Kayque Ferreira dos Santos</strong><br>NEXVORA — Digital Products &amp; Software<br>Aplicativo: OrçaGráfica<br>Privacidade e exclusão de conta: <a href="mailto:nexvora.software@gmail.com">nexvora.software@gmail.com</a><br>Suporte técnico: <a href="mailto:nexvorasoftware+suporte@gmail.com">nexvorasoftware+suporte@gmail.com</a></div>
 
-      <p>
-        Os dados associados a uma conta são vinculados ao identificador
-        correspondente da conta, buscando impedir que os dados de um
-        usuário sejam apresentados a outro usuário.
-      </p>
-
-
-      <h2>6. Compartilhamento de dados</h2>
-
-      <p>
-        O OrçaGráfica não vende os dados pessoais dos usuários.
-      </p>
-
-      <p>
-        Os dados podem ser processados por provedores de infraestrutura
-        necessários ao funcionamento do aplicativo, como serviços de
-        autenticação, armazenamento e infraestrutura em nuvem.
-      </p>
-
-      <p>
-        Esses serviços são utilizados exclusivamente na medida necessária
-        para fornecer os recursos correspondentes do aplicativo.
-      </p>
-
-
-      <h2>7. Documentos PDF</h2>
-
-      <p>
-        O aplicativo pode utilizar as informações fornecidas pelo usuário
-        para gerar orçamentos e documentos em formato PDF.
-      </p>
-
-      <p>
-        O compartilhamento desses documentos é realizado pelo próprio
-        usuário por meio das funções disponíveis no dispositivo.
-      </p>
-
-
-      <h2>8. Planos e assinaturas</h2>
-
-      <p>
-        O OrçaGráfica oferece diferentes modalidades de utilização,
-        incluindo plano gratuito e planos pagos com cobrança mensal
-        ou anual.
-      </p>
-
-      <p>
-        Os planos pagos podem possuir renovação automática, conforme as
-        condições apresentadas ao usuário no momento da contratação.
-      </p>
-
-      <p>
-        Os preços e condições comerciais dos planos podem ser alterados
-        periodicamente. Os planos pagos poderão sofrer reajuste anual,
-        conforme as condições comerciais aplicáveis e as informações
-        apresentadas ao usuário pela plataforma responsável pela cobrança.
-      </p>
-
-      <p>
-        Informações relacionadas ao pagamento, cobrança, renovação e
-        assinatura poderão ser processadas pela plataforma de pagamento
-        ou pela loja de aplicativos responsável pela transação, conforme
-        aplicável.
-      </p>
-
-      <p>
-        As condições de cancelamento e gerenciamento da assinatura serão
-        apresentadas de acordo com a plataforma utilizada para a contratação.
-      </p>
-
-
-      <h2>9. Segurança</h2>
-
-      <p>
-        Adotamos medidas técnicas destinadas a proteger as informações
-        utilizadas pelo aplicativo contra acesso não autorizado, alteração,
-        perda ou divulgação indevida.
-      </p>
-
-      <p>
-        Nenhum sistema eletrônico pode garantir segurança absoluta, mas
-        buscamos utilizar práticas razoáveis de proteção compatíveis com
-        a finalidade do serviço.
-      </p>
-
-
-      <h2>10. Exclusão de dados</h2>
-
-      <p>
-        O usuário poderá solicitar a exclusão de sua conta e dos dados
-        pessoais associados por meio dos mecanismos disponibilizados pelo
-        OrçaGráfica ou pelos canais de contato informados nesta política.
-      </p>
-
-      <p>
-        Quando a funcionalidade de exclusão estiver disponível diretamente
-        no aplicativo, ela também poderá ser utilizada para essa finalidade.
-      </p>
-
-      <p>
-        Algumas informações poderão ser mantidas quando houver obrigação
-        legal ou necessidade legítima de preservação.
-      </p>
-
-
-      <h2>11. Privacidade de crianças</h2>
-
-      <p>
-        O OrçaGráfica não é direcionado especificamente a crianças.
-        Não solicitamos conscientemente dados pessoais de crianças para
-        finalidades incompatíveis com a legislação aplicável.
-      </p>
-
-
-      <h2>12. Alterações desta política</h2>
-
-      <p>
-        Esta Política de Privacidade poderá ser atualizada periodicamente
-        para refletir alterações no aplicativo, nos serviços utilizados
-        ou nas exigências legais.
-      </p>
-
-      <p>
-        A versão mais recente estará disponível nesta página.
-      </p>
-
-
-      <h2>13. Contato</h2>
-
-      <p>
-        Para dúvidas, solicitações relacionadas à privacidade ou questões
-        relacionadas aos dados utilizados pelo OrçaGráfica, entre em
-        contato com o responsável pelo aplicativo.
-      </p>
-
-      <p>
-        <strong>NEXVORA Digital Products</strong><br>
-        Aplicativo: <strong>OrçaGráfica</strong>
-      </p>
-
-      <div class="footer">
-        Esta página apresenta a Política de Privacidade do aplicativo
-        OrçaGráfica e deve ser mantida publicamente acessível enquanto
-        o aplicativo estiver disponível.
-        <br><br>
-        © 2026 NEXVORA Digital Products — OrçaGráfica
-      </div>
-
-    </article>
-  </main>
-
+<div class="footer">Esta Política de Privacidade refere-se ao aplicativo OrçaGráfica para Android. Ela deve permanecer pública, acessível e atualizada enquanto o aplicativo estiver disponível. A versão publicada nesta página prevalece sobre cópias anteriores.<br><br>© 2026 NEXVORA — Digital Products &amp; Software. Todos os direitos reservados.</div>
+</article></main>
 </body>
 </html>
